@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#260f1d">
+<title>For Maya, With Love ❤️</title>
+<style>
+:root{--wine:#3a1427;--rose:#d9879b;--blush:#f7dce2;--cream:#fff7f0;--gold:#e9c99b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#71354d 0%,transparent 48%),linear-gradient(155deg,#180b16,#351326 55%,#180b16);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:radial-gradient(#fff 0.6px,transparent .6px);background-size:19px 19px}
+#petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+.petal{position:absolute;top:-30px;color:#f5bdca;opacity:.7;animation:drift linear infinite}
+@keyframes drift{to{transform:translate3d(45px,110vh,0) rotate(360deg)}}
+main{width:min(720px,100%);margin:auto;padding:30px 21px 65px;position:relative;z-index:1}
+.kicker{text-align:center;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase}
+.hero{text-align:center;padding:55px 0 38px}
+.heart-icon{font-size:28px;color:var(--rose);text-shadow:0 0 25px #e99bad88;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.16)}}
+h1{font-weight:400;font-size:clamp(48px,11vw,82px);line-height:.98;margin:20px 0 17px;letter-spacing:-.04em}
+h1 em{color:var(--blush);font-weight:400}
+.subtitle{font:13px/1.9 Arial,sans-serif;color:#e5cbd2;max-width:370px;margin:0 auto}
+.divider{display:flex;align-items:center;gap:14px;justify-content:center;color:var(--gold);margin:27px auto}
+.divider:before,.divider:after{content:"";width:55px;height:1px;background:#d8ad9b77}
+.intro{max-width:490px;text-align:center;margin:0 auto 32px;color:#f4e3e5;font-size:18px;line-height:1.8}
+.gift-wrap{text-align:center;padding:8px 0 48px}
+.gift{position:relative;width:112px;height:96px;border:1px solid #f1d4ad;background:linear-gradient(135deg,#bd6177,#84364e);border-radius:7px;box-shadow:0 14px 35px #08030a66;cursor:pointer;transition:.25s}
+.gift:hover{transform:translateY(-5px) rotate(-2deg)}
+.gift:before{content:"";position:absolute;top:0;bottom:0;left:47px;width:17px;background:var(--gold)}
+.gift:after{content:"";position:absolute;left:0;right:0;top:39px;height:17px;background:var(--gold)}
+.bow{position:absolute;top:-24px;left:34px;width:45px;height:28px;z-index:1}
+.bow:before,.bow:after{content:"";position:absolute;width:23px;height:19px;border:6px solid var(--gold);border-radius:50% 50% 5px 50%}
+.bow:before{left:-2px;transform:rotate(25deg)}.bow:after{right:-2px;transform:scaleX(-1) rotate(25deg)}
+.tap{font:10px Arial,sans-serif;letter-spacing:.2em;color:var(--gold);margin-top:20px}
+.letter{display:none;background:linear-gradient(145deg,#fff8f2,#f6e7e5);color:#462638;border:1px solid #f4d7d4;border-radius:20px;padding:clamp(25px,7vw,48px);box-shadow:0 24px 70px #08030a66;animation:appear .8s ease both}
+.letter.show{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.eyebrow{text-align:center;color:#a75d72;font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.letter h2{text-align:center;font-size:clamp(31px,7vw,43px);font-weight:400;margin:14px 0 27px}
+.letter p{font-size:17px;line-height:1.9;margin:0 0 17px}
+.letter .center{text-align:center;color:#a24e69;font-style:italic}
+.signature{text-align:right;color:#9b4d67;font-size:23px;font-style:italic;margin-top:28px}
+.little-note{text-align:center;margin:40px auto 0;max-width:440px;color:#e9d4da;font-size:16px;line-height:1.9}
+.little-note strong{color:var(--gold);font-weight:400;font-style:italic}
+footer{text-align:center;color:#c6aeb8;font:10px/2 Arial,sans-serif;letter-spacing:.15em;margin-top:48px}
+footer span{display:block;color:var(--rose);font-size:19px;letter-spacing:0}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:6px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="petals" aria-hidden="true"></div>
+<main>
+  <div class="kicker">A little piece of my heart, for you</div>
+  <header class="hero">
+    <div class="heart-icon">♡</div>
+    <h1>Merry Christmas,<br><em>my Maya</em></h1>
+    <p class="subtitle">If I could wrap one feeling and place it under your tree, it would be all the love I have for you.</p>
+    <div class="divider">✧</div>
+  </header>
+
+  <p class="intro">Somewhere between all the ordinary days, you became my favourite part of life. So today, this little surprise is just for you. ❤️</p>
+
+  <section class="gift-wrap" id="giftWrap">
+    <button class="gift" id="openGift" aria-label="Open your Christmas gift"><span class="bow"></span></button>
+    <div class="tap">OPEN YOUR LITTLE CHRISTMAS GIFT</div>
+  </section>
+
+  <article class="letter" id="letter" aria-live="polite">
+    <div class="eyebrow">A letter from my heart</div>
+    <h2>To my Maya, ♡</h2>
+    <p>Merry Christmas, my love. ❤️</p>
+    <p>I wish I could be next to you right now, holding your hand, looking at your smile, and making little memories with you. Maybe we cannot spend this Christmas together in person, but please know that a part of my heart is always right there with you.</p>
+    <p>You make even the simplest days feel special. Your presence brings a kind of happiness that I cannot always put into words. And if there is one thing I am grateful for this Christmas, it is having you in my life.</p>
+    <p>I hope your day is as lovely as your smile, as warm as your hugs, and as beautiful as the feeling you give me. Whenever you look at the lights this Christmas, I hope you remember that someone, somewhere, is smiling because you exist.</p>
+    <p class="center">Distance may keep us apart for now, but it will never make you any less close to my heart.</p>
+    <p>I cannot promise you a perfect world, Maya. But I can promise to keep choosing you, to care for you, and to make more beautiful memories with you, one day at a time.</p>
+    <p class="signature">All my love, always. ❤️</p>
+  </article>
+
+  <div class="little-note">And one last thing…<br><strong>My favourite Christmas wish is simply you.</strong></div>
+  <footer>MADE WITH LOVE, JUST FOR YOU<span>♥</span>MERRY CHRISTMAS, MAYA</footer>
+</main>
+<script>
+const petals=document.getElementById('petals');
+for(let i=0;i<26;i++){const p=document.createElement('span');p.className='petal';p.textContent=['♡','✦','❀'][i%3];p.style.left=Math.random()*100+'%';p.style.fontSize=(9+Math.random()*12)+'px';p.style.animationDuration=(9+Math.random()*12)+'s';p.style.animationDelay=(-Math.random()*18)+'s';petals.appendChild(p)}
+document.getElementById('openGift').addEventListener('click',()=>{document.getElementById('giftWrap').style.display='none';const l=document.getElementById('letter');l.classList.add('show');setTimeout(()=>l.scrollIntoView({behavior:'smooth',block:'center'}),100)});
+</script>
+</body>
+</html>
